@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Khushitya Art | Royal Handcrafted Jewelry</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              royal: ['"Cinzel"', 'serif'],
+              serif: ['"Playfair Display"', 'serif'],
+              sans: ['"Lato"', 'sans-serif'],
+            },
+            colors: {
+              royal: {
+                50: '#f9f5f6',
+                100: '#f2e8eb',
+                200: '#e6cfd6',
+                300: '#d5a8b5',
+                400: '#be7489',
+                500: '#a34862',
+                600: '#86324a',
+                700: '#70253b', 
+                800: '#5e2133', // Deep Burgundy
+                900: '#501f2f',
+              },
+              gold: {
+                100: '#fbf8eb',
+                200: '#f5ecc4',
+                300: '#edd992',
+                400: '#e3c156',
+                500: '#d4af37', // Classic Gold
+                600: '#b38d26',
+                700: '#8e6b20',
+                800: '#765722',
+                900: '#644923',
+              }
+            },
+            backgroundImage: {
+              'gradient-royal': 'linear-gradient(to right, #5e2133, #86324a)',
+              'gradient-gold': 'linear-gradient(to right, #d4af37, #f3e5ab, #d4af37)',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #FAFAF9; /* Warm stone/cream background */
+      }
+      /* Custom scrollbar for a premium feel */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f2e8eb;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #86324a;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #5e2133;
+      }
+      
+      /* Animation Utilities */
+      .animate-on-scroll {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+      }
+      .animate-on-scroll.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .hover-shine {
+        position: relative;
+        overflow: hidden;
+      }
+      .hover-shine::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 50%;
+        height: 100%;
+        background: linear-gradient(to right, transparent, rgba(255,255,255,0.3), transparent);
+        transform: skewX(-25deg);
+        transition: 0.5s;
+      }
+      .hover-shine:hover::after {
+        left: 100%;
+        transition: 0.7s;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.6"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="text-slate-800 antialiased overflow-x-hidden">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
